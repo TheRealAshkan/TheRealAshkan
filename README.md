@@ -1,21 +1,19 @@
-<div align="center">
+ <div align="center">
 
 # Hi 👋, I'm Ashkan Mahdizadeh
 
-### 🚀 Fullstack Developer
+### 💻 Software Engineer
 
-Building modern, scalable, and high-performance web applications with **React**, **Next.js**, and **FastAPI**.
+Designing and building scalable software solutions, modern web applications, and interactive experiences.
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1200&center=true&vCenter=true&width=600&lines=Fullstack+Developer;React+%7C+Next.js+%7C+FastAPI;Clean+Code+%26+Scalable+Architecture" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&center=true&vCenter=true&width=650&lines=Software+Engineer;Fullstack+Web+Developer;Python+%26+TypeScript+Developer;Game+Development+with+Godot;Building+Scalable+Software" alt="Typing SVG" />
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Software_Engineering-181717?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Fullstack_Development-007ACC?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Game_Development-478CBF?style=for-the-badge&logo=godotengine&logoColor=white"/>
 </p>
 
 </div>
@@ -26,60 +24,120 @@ Building modern, scalable, and high-performance web applications with **React**,
 
 ```ts
 const ashkan = {
-  role: "Fullstack Developer",
-  frontend: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
-  backend: ["FastAPI", "Python"],
-  databases: ["PostgreSQL", "MongoDB", "MySQL"],
-  tools: ["Docker", "Git", "Linux"],
-  currentlyLearning: ["System Design", "Cloud", "Microservices"],
+  role: "Software Engineer",
+
+  frontend: [
+    "React",
+    "Next.js",
+    "TypeScript",
+    "JavaScript",
+    "Tailwind CSS"
+  ],
+
+  backend: [
+    "Python",
+    "FastAPI",
+    "Node.js",
+    "PHP"
+  ],
+
+  databases: [
+    "PostgreSQL",
+    "MySQL",
+    "MongoDB",
+    "Redis"
+  ],
+
+  gameDevelopment: [
+    "Godot",
+    "GDScript"
+  ],
+
+  tools: [
+    "Git",
+    "Docker",
+    "Linux",
+    "VS Code",
+    "Postman"
+  ],
+
+  interests: [
+    "Software Architecture",
+    "System Design",
+    "Artificial Intelligence",
+    "Game Development",
+    "Scalable Systems"
+  ]
 };
 ```
 
 ---
 
-## 🚀 Tech Stack
+## 🛠️ Technologies & Tools
 
-### Frontend
+### Frontend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind" />
 </p>
 
-### Backend
+### Backend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,fastapi,nodejs" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,php" />
 </p>
 
-### Database
+### Database & Storage
 
 <p>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis" />
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis" />
 </p>
 
-### DevOps & Tools
+### Game Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman" />
+  <img src="https://skillicons.dev/icons?i=godot,cs" />
+</p>
+
+### DevOps & Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman" />
 </p>
 
 ---
 
+## 🎯 Areas of Interest
+
+- Software Architecture & System Design
+- Fullstack Web Development
+- RESTful APIs & Backend Engineering
+- Artificial Intelligence & AI-powered Applications
+- Game Development with Godot Engine
+- Performance Optimization & Scalable Systems
+
+---
 
 ## 🌐 Connect with Me
 
-<p align="center">
+<div align="center">
+
 <a href="https://github.com/TheRealAshkan">
-<img src="https://skillicons.dev/icons?i=github" height="45"/>
+  <img src="https://skillicons.dev/icons?i=github" height="45" alt="GitHub"/>
 </a>
-</p>
+
+<br/><br/>
+
+![](https://komarev.com/ghpvc/?username=TheRealAshkan&style=for-the-badge&color=blueviolet)
+
+</div>
 
 ---
 
 <div align="center">
 
-### 💻 *Code • Build • Learn • Repeat*
+### 🚀 Engineer • Build • Innovate • Repeat
 
-![](https://komarev.com/ghpvc/?username=TheRealAshkan&style=for-the-badge&color=blueviolet)
+*Turning ideas into reliable software.*
 
 </div>
